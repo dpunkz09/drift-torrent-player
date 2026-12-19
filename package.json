@@ -1,6 +1,6 @@
 {
   "name": "drift-player",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "private": true,
   "type": "module",
   "engines": {
@@ -23,12 +23,26 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "sharp": "0.35.6",
-    "webtorrent": "3.0.21"
+    "webtorrent": "3.0.21",
+    "webrtc-polyfill": "file:./adapters/rtc",
+    "cross-fetch-ponyfill": "file:./adapters/fetch",
+    "ip": "file:./adapters/tracker-ip"
   },
   "devDependencies": {
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "typescript": "~5.9.3"
+  },
+  "allowScripts": {
+    "utp-native": false,
+    "bufferutil": false,
+    "utf-8-validate": false,
+    "ip-set": false
+  },
+  "overrides": {
+    "webrtc-polyfill": "$webrtc-polyfill",
+    "cross-fetch-ponyfill": "$cross-fetch-ponyfill",
+    "ip": "$ip"
   }
 }

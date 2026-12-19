@@ -25,6 +25,12 @@ Open [http://127.0.0.1:3000](http://127.0.0.1:3000). Use the address printed in 
 
 For a local production build, run `npm run build` followed by `npm start`. The server requires a persistent Node process, writable temporary storage, and peer sockets. Keep it bound to loopback. Static exports, edge runtimes, and serverless functions cannot run this architecture.
 
+## Linux install and upgrades
+
+For v1.7.1 copy the complete `adapters/` directory alongside the updated `package.json` and `package-lock.json`. Keep your existing environment files and download folder. With Node 24 and npm 11, run `npm ci`, `npm run build` and restart the existing Drift service. A fresh installation also works with `npm ci --ignore-scripts`.
+
+Drift uses TCP BitTorrent peers, DHT and HTTP/UDP trackers. WebRTC-only peers are unavailable on standard Node. The local npm overrides expose platform WebRTC availability and built-in fetch, and implement the unsigned IPv4 conversion used by the bundled tracker. These small adapters are specific to the locked dependency versions. Review their interfaces before upgrading WebTorrent or bittorrent-tracker. The install policy declines optional native performance scripts and the ip-set package-manager check.
+
 ## Downloads
 
 Open **Downloads** from the player or visit `/downloads`. You can close every browser tab, stop playback or open another torrent. Downloads continue while the computer is awake and the local Drift process is running. The page shows saved bytes, progress, speed and estimated time remaining. Up to two files download at a time. Additional selections wait in the queue.
