@@ -1,0 +1,140 @@
+.wordmark {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.product-name {
+  color: #b5b9c6;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-left: 1px solid #373941;
+  padding-left: 20px;
+}
+.player-top .enable-audio {
+  margin-left: auto;
+  cursor: pointer;
+  pointer-events: auto;
+  flex-shrink: 0;
+  color: #fff;
+}
+.player-top .enable-audio:hover {
+  background: #151620de;
+}
+.controls-hidden .enable-audio {
+  pointer-events: none;
+}
+.hint a,
+.guide a {
+  color: #ff9a7e;
+  text-decoration: none;
+}
+.hint a {
+  margin-left: 10px;
+  font-weight: 650;
+}
+.hint a:hover,
+.guide a:hover {
+  text-decoration: underline;
+}
+.about-drift {
+  padding: 26px 0 46px;
+  border-top: 1px solid #24252a;
+}
+.about-drift h2 {
+  font-size: 1.12rem;
+  color: #e3e5ec;
+}
+.about-drift p {
+  max-width: 76ch;
+  color: var(--dim);
+  margin: 9px 0 0;
+  line-height: 1.7;
+}
+.guide-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.92rem;
+  color: var(--dim);
+}
+.home-link {
+  display: flex;
+  text-decoration: none;
+  color: inherit;
+}
+.guide {
+  max-width: 760px;
+  padding-top: clamp(36px, 6vw, 74px);
+  padding-bottom: 80px;
+}
+.guide h1 {
+  font-size: clamp(2.15rem, 4vw, 3.4rem);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  margin: 0;
+  text-wrap: balance;
+}
+.guide h2 {
+  margin-top: 2.3rem;
+  font-size: 1.45rem;
+}
+.guide h3 {
+  font-size: 1.06rem;
+}
+.guide .lead {
+  font-size: 1.16rem;
+  color: #d3d5df;
+}
+.guide p,
+.guide li {
+  color: #b8bdc9;
+  font-size: 1.025rem;
+  line-height: 1.78;
+  margin: 12px 0;
+}
+.guide strong {
+  color: #f1f3fb;
+}
+.guide ol {
+  padding-left: 24px;
+}
+.guide li {
+  padding-left: 5px;
+}
+.guide li::marker {
+  font-weight: bold;
+  color: var(--accent);
+}
+.guide-download {
+  vertical-align: -0.14em;
+  color: #ff9c80;
+}
+.return-link {
+  display: inline-block;
+  margin-top: 24px;
+  font-weight: 700;
+}
+@media (max-width: 870px) {
+  .wordmark .product-name {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    padding: 0;
+    border: 0;
+  }
+}
+@media (max-width: 540px) {
+  .player-top {
+    gap: 7px;
+  }
+  .player-top .enable-audio {
+    padding: 4px 8px;
+  }
+  .hint a {
+    display: block;
+    margin: 6px 0 0;
+  }
+}
