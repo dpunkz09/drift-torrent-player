@@ -1,7 +1,7 @@
 module.exports = {
   apps: [
     {
-      name: "tongitspinoy-profit-analyzer",
+      name: "drift-torrent-player",
       cwd: "/var/www/jpaworx.com/drift-torrent-player",
       script: "node_modules/.bin/next",
       args: "start",
